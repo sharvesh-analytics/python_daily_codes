@@ -1,3 +1,4 @@
+
 num = int(input("Enter the number:"))
 
 a=0
