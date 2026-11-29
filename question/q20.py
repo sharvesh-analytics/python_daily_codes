@@ -1,3 +1,4 @@
+
 num = int(input("Enter number of term: "))
 
 a=0
