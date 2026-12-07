@@ -4,4 +4,4 @@ maximum = max(numbers)
 minimum = min(numbers)
 
 print("Maximum:", maximum)
-print("Minimum:", minimum)Q29
+print("Minimum:", minimum)
